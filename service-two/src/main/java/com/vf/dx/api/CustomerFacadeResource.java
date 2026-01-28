@@ -15,7 +15,7 @@ public class CustomerFacadeResource {
 
     @GET
     @Path("/{id}/account")
-    public Uni<Object> getCustomerAccount(@PathParam("id") String id) {
+    public Uni<AccountClient.AccountDto> getCustomerAccount(@PathParam("id") String id) {
         return accountClient.getById(id);
     }
 }
